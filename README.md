@@ -11,11 +11,12 @@
 
 ## 🛠️ Skills
 
-**Languages:** Python, SQL
-**GenAI and agents:** LangChain, LangGraph, RAG, Prompt Engineering, LLM APIs (Sarvam, Gemini)
-**Vector search and NLP:** FAISS, Hugging Face (sentence-transformers)
-**Data analytics:** Data cleaning, exploratory analysis, correlation analysis, visualization (Matplotlib, Seaborn), K-Means clustering (scikit-learn), SQL aggregation, Pandas, NumPy
-**Tools:** Git, GitHub, Streamlit, Pytest, VS Code
+**Languages:** Python, SQL  
+**GenAI and agents:** LangChain, LangGraph, RAG, Prompt Engineering, LLM APIs (Sarvam, Gemini)  
+**Vector search and NLP:** FAISS, Hugging Face (sentence-transformers)  
+**Data analytics:** Data cleaning, exploratory analysis, correlation analysis, visualization (Matplotlib, Seaborn), K-Means clustering (scikit-learn), SQL aggregation, Pandas, NumPy  
+**Tools:** Git, GitHub, Streamlit, Pytest, VS Code  
+
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/raghavdikshit) 
 
